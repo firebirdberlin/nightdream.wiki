@@ -2,6 +2,11 @@
 
 ## FAQ
 
+### The landscape orientation does not work
+Starting from Android 5 Daydreams have a bug. The screen orientation changes to portrait as soon as the screen lock is activated.
+ * Solution 1: Disable Daydreams completely (System Settings > Display > Daydream). Instead you can setup the auto start feature of the app to your needs. 
+ * Solution 2: Try to enable Settings > Appearance > Force auto rotation in DayDream.
+ 
 ### Weather data are not shown
 Weather data usually are updated once within 2 hours. 
 
