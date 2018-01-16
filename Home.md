@@ -20,14 +20,59 @@ Weather data may not be shown for several reasons.
  * The network may not be connected. Check your network connection.
 
 
+### Night mode
+Night Clock has two modes of operation: day mode and night mode.
+
+The night mode has the following features:
+ * You can set different colors.
+ * There is no automatic brightness control. The display brightness is set to a fixed value even
+   if the automatic brightness feature is enabled.
+ * The display may be switched off. The display is switched back on if the luminosity exceeds a
+   predefined value (default: 20 lux). If the ambient noise detection is activated, then noise will
+   also re-activate the screen. Noise may also slightly increase the brightness of the display in
+   both of the modes.
+ * The night mode can be activated automatically as soon as it gets dark (and silent if ambient
+   noise detection is active). Other modes of activation are *scheduled* and *manual*. These are
+   meant for devices which do not have a light sensor. If you want to benefit from the automatic
+   brightness control you should leave the night mode activation settings at *automatic*.
+
+
 ### Brightness settings
 
 #### Manual brightness mode
 
-Sliding along the upper rim of the device you can tune the display brightness. The app remembers
-the current brightness value in night mode which is different from the setting in day mode. Thus,
+Sliding along the upper rim of the display you can tune its brightness. The app remembers the
+current brightness value in night mode which is different from the setting in day mode. Thus,
 when the mode changes the brightness may increase/ decrease.
 
 While operating on battery the brightness may never be larger than the maximum brightness value
 defined at *Preferences > Appearance > Maximum screen brightness on battery*
 
+#### Automatic brightness mode
+
+In the automatic brightness mode the device sets the display brightness depending on the luminosity.
+The brightness is automatically set within the pre-defined bounds of the *minimum brightness* and
+the *maximum brightness*. If the device is on battery another value of the maximum brightness is
+used.  The *maximum brightness on battery* should be reduced as much as possible as the display
+consumes most of the energy.
+
+Changes in the ambient light conditions should take effect after approximately 20s.
+
+The *brightness offset* helps to adjust the automatic brightness control to your personal needs.
+The type of the display, eg. LCD or AMOLED, and the colors shown on the display, have a strong
+influence on how the display looks like. With the offset you can tune the brightness to be lower
+or brighter than the default value *0*. Because in low light conditions another offset is needed
+than in a bright environment, the offset can be tuned from the main view by sliding your finger
+along the upper rim of your display.
+
+In low light conditions the automatic brightness control may not be very accurate. This is due to
+the fact that most of the devices do not report accurate values below 10 lux.
+
+
+### The interface is locked
+
+If Night Clock shows a lock symbol in the top left corner instead of the menu icon (aka burger icon)
+the user interface is locked. In order to unlock simply long press the lock icon. Vice versa the
+user interface is locked by long pressing the menu icon.
+
+If the standby mode is enabled, the user interface always starts in locked mode.
