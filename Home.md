@@ -25,7 +25,7 @@ Night Clock has two modes of operation: day mode and night mode.
 
 The night mode has the following features:
  * You can set different colors.
- * There is no automatic brightness control. The display brightness is set to a fixed value even
+ * There is no automatic brightness control. The display brightness is set to a fixed value, even
    if the automatic brightness feature is enabled.
  * The display may be switched off. The display is switched back on if the luminosity exceeds a
    predefined value (default: 20 lux). If the ambient noise detection is activated, then noise will
