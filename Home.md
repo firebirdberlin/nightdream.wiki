@@ -76,3 +76,19 @@ the user interface is locked. In order to unlock simply long press the lock icon
 user interface is locked by long pressing the menu icon.
 
 If the standby mode is enabled, the user interface always starts in locked mode.
+
+### Web Radio
+
+#### How to play a radio stream
+
+The web radio panel appears by tapping the radio icon from the sidebar.
+
+Tab the "+" button to add a new radio station to the panel. You can search for radio stations or enter a url you know. This can be a plain mp3 stream url but also m3u/pls playlists.
+
+Stop playing a radio station by pressing its button again.
+
+#### How to remove or edit a radio station button
+
+Just tap on a radio station button a bit longer ("long press") to open the radio streams configuration window. There you can alter the radio stream for that button or remove it.
+
+
