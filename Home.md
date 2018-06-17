@@ -2,6 +2,14 @@
 
 ## FAQ
 
+### My own MP3 as alarm tone
+
+In the dialog for setting the alarm tone you can choose your custom MP3 file, at the bottom of the dialog.
+Just navigate to your music folder and select the file you like. With the next release this dialog will move to the alarm overview allowing you to set different alarm tones per alarm. 
+
+### Add custom fonts
+
+You can choose plain .ttf and .otf files, but also .zip archives which may contain multiple font files. Just navigate to your download folder and choose a file you downloaded before. There are sources of free fonts in the web, such as [fonts.google.com](https://fonts.google.com/) and [Font Squirrel](https://www.fontsquirrel.com/).
 
 ### The landscape orientation does not work
 Starting from Android 5 Daydreams have a bug. The screen orientation changes to portrait as soon as the screen lock is activated.
