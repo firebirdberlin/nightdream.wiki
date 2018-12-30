@@ -1,8 +1,10 @@
 # NightDream Wiki
 
 ## FAQ
+### Autostart/ Standby mode/ Always on
+The app has different options for auto starting. If you enable the autostart it starts as soon as it gets connected to a power source. In contrast if you enable standby it waits until the device goes into standby, i.e. the screen turns off. The "always on" feature is starting the app while the device is not charging. In order to save some battery I advise to stop the app after some minutes (Preferences > Autostart > Stop automatically > on battery timeout). 
 
-### My own MP3 as alarm tone
+### Custom mp3 as alarm tone
 
 In the dialog for setting the alarm tone you can choose your custom MP3 file, at the bottom of the dialog.
 Just navigate to your music folder and select the file you like. With the next release this dialog will move to the alarm overview allowing you to set different alarm tones per alarm. 
