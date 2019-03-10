@@ -7,8 +7,8 @@ An alarm is stopped by tapping the lower right corner. Snooze is enabled by tapp
 
 Upcoming alarms can be stopped from the notification area. The notification is shown one hour before the alarm time. 
 
-### Autostart/ Standby mode/ Always on
-The app has different options for auto starting. If you enable the autostart it starts as soon as it gets connected to a power source. In contrast if you enable standby it waits until the device goes into standby, i.e. the screen turns off. The "always on" feature is starting the app while the device is not charging. In order to save some battery I advise to stop the app after some minutes (Preferences > Autostart > Stop automatically > on battery timeout). 
+### Autostart/ Always on
+The app has different options for auto starting. If you enable the autostart it starts as soon as it gets connected to a power source. If the app is interupted it waits until the device goes back into standby, i.e. the screen turns off and restarts the night clock. The "always on" feature is starting the app while the device is not charging. In order to save some battery I advise to stop the app after some minutes (Preferences > Autostart > Stop automatically > on battery timeout). 
 
 ### Custom mp3 as alarm tone
 
