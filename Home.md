@@ -19,6 +19,9 @@ Just navigate to your music folder and select the file you like. With the next r
 
 You can choose plain .ttf and .otf files, but also .zip archives which may contain multiple font files. Just navigate to your download folder and choose a file you downloaded before. There are sources of free fonts in the web, such as [fonts.google.com](https://fonts.google.com/) and [Font Squirrel](https://www.fontsquirrel.com/).
 
+### AM/PM indicator not working properly
+The seven segment font is not able to draw uppercase letters very precisely. An alternative font is a 14 segments digital font as found at https://www.keshikan.net/fonts-e.html. 
+
 ### The landscape orientation does not work
 Starting from Android 5 Daydreams have a bug. The screen orientation changes to portrait as soon as the screen lock is activated.
  * Solution 1: Disable Daydreams completely (System Settings > Display > Daydream). Instead you can setup the auto start feature of the app to your needs.
@@ -106,5 +109,4 @@ Stop playing a radio station by pressing its button again.
 #### How to remove or edit a radio station button
 
 Just tap on a radio station button a bit longer ("long press") to open the radio streams configuration window. There you can alter the radio stream for that button or remove it.
-
 
