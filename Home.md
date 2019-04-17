@@ -1,5 +1,5 @@
 # Night Clock Wiki
-[[deutsch|faq_de]]
+[[> Häufig gestellte Fragen (Deutsch) |faq_de]]
 ## Frequently Asked Questions (FAQ)
 ### Alarm clock
 #### How do I stop or snooze an alarm ?
