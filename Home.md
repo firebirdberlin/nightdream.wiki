@@ -1,5 +1,5 @@
 # Night Clock Wiki
-
+[[deutsch|faq_de]]
 ## Frequently Asked Questions (FAQ)
 ### Alarm clock
 #### How do I stop or snooze an alarm ?
@@ -109,4 +109,3 @@ Stop playing a radio station by pressing its button again.
 #### How to remove or edit a radio station button
 
 Just tap on a radio station button a bit longer ("long press") to open the radio streams configuration window. There you can alter the radio stream for that button or remove it.
-
