@@ -1,6 +1,6 @@
-# Häufig gestellte Fragen (frequently asked questions - FAQ)
+# Häufig gestellte Fragen
 
-[[Frequently Asked Questions (English)|home]]
+[[Frequently Asked Questions - FAQ (English)|home]]
 
 ## Autostart/ Always on
 
