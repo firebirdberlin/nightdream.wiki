@@ -1,6 +1,6 @@
-# NightDream Wiki
+# Night Clock Wiki
 
-## FAQ
+## Frequently Asked Questions (FAQ)
 ### Alarm clock
 #### How do I stop or snooze an alarm ?
 An alarm is stopped by tapping the lower right corner. Snooze is enabled by tapping anywhere else. The snooze time is adjustbable in preferences > alarms. 
