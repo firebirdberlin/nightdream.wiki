@@ -1,4 +1,7 @@
-# FAQ
+# Häufig gestellte Fragen (frequently asked questions - FAQ)
+
+[[english|faq]]
+
 ## Autostart/ Always on
 
 Für den Autostart gibt es zwei Möglichkeiten: Autstart und Always On
