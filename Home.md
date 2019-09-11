@@ -1,26 +1,68 @@
 # Night Clock Wiki
 [[> Häufig gestellte Fragen (Deutsch) |faq_de]]
 ## Frequently Asked Questions (FAQ)
+
+### In-App payments
+#### Which payment options do I have ?
+There a different packages available.
+
+##### Full version
+Gives access to all paid features which are described below.
+The full version is only available as long as you didn't purchase one
+of the packages.
+
+##### Weather and design package
+Adds weather information a a status line below the clock in the main
+view as well as in the widget.
+
+Only one digital clock layout and one analog clock layout can be accessed
+in the free version. The package adds new analog clock faces. Which can
+freely be modified using an integrated designer.
+
+#### Web radio package
+Adds the ability to play web radio streams from the main interface.
+Custom sounds or radio streams can be used as alarm clock.
+
+#### Abilities
+Adds additional abilities to the app.
+ - Always On: Start the app automatically without connecting a power
+ source.
+ - Scheduled Autostart: Start the app at a certain time (without
+ having to setup an alarm)
+ - Notifications: start the app when new notifications show up.
+
+#### Donation
+I you like to send a special appreciation for the app you can choose a
+donation. I will grant access to the paid features. As a special gift
+the donation unlocks a retro flip card design.
+
+
 ### Alarm clock
 #### How do I stop or snooze an alarm ?
-An alarm is stopped by tapping the lower right corner. Snooze is enabled by tapping anywhere else. The snooze time is adjustbable in preferences > alarms. 
+An alarm is stopped by tapping the lower right corner. Snooze is enabled by tapping anywhere else. 
+The snooze time is adjustbable in preferences > alarms.
 
-Upcoming alarms can be stopped from the notification area. The notification is shown one hour before the alarm time. 
+Upcoming alarms can be stopped from the notification area. The notification is shown one hour 
+before the alarm time.
 
 ### Autostart/ Always on
-The app has different options for auto starting. If you enable the autostart it starts as soon as it gets connected to a power source. If the app is interupted it waits until the device goes back into standby, i.e. the screen turns off and restarts the night clock. The "always on" feature is starting the app while the device is not charging. In order to save some battery I advise to stop the app after some minutes (Preferences > Autostart > Stop automatically > on battery timeout). 
+The app has different options for auto starting. If you enable the autostart it starts as soon as 
+it gets connected to a power source. If the app is interupted it waits until the device goes back 
+into standby, i.e. the screen turns off and restarts the night clock. The "always on" feature is 
+starting the app while the device is not charging. In order to save some battery I advise to stop 
+the app after some minutes (Preferences > Autostart > Stop automatically > on battery timeout).
 
 ### Custom mp3 as alarm tone
 
 In the dialog for setting the alarm tone you can choose your custom MP3 file, at the bottom of the dialog.
-Just navigate to your music folder and select the file you like. With the next release this dialog will move to the alarm overview allowing you to set different alarm tones per alarm. 
+Just navigate to your music folder and select the file you like. With the next release this dialog will move to the alarm overview allowing you to set different alarm tones per alarm.
 
 ### Custom fonts
 
 You can choose plain .ttf and .otf files, but also .zip archives which may contain multiple font files. Just navigate to your download folder and choose a file you downloaded before. There are sources of free fonts in the web, such as [fonts.google.com](https://fonts.google.com/) and [Font Squirrel](https://www.fontsquirrel.com/).
 
 ### AM/PM indicator not working properly
-The seven segment font is not able to draw uppercase letters very precisely. An alternative font is a 14 segments digital font as found at https://www.keshikan.net/fonts-e.html. 
+The seven segment font is not able to draw uppercase letters very precisely. An alternative font is a 14 segments digital font as found at https://www.keshikan.net/fonts-e.html.
 
 ### The landscape orientation does not work
 Starting from Android 5 Daydreams have a bug. The screen orientation changes to portrait as soon as the screen lock is activated.
@@ -102,10 +144,12 @@ If the standby mode is enabled, the user interface always starts in locked mode.
 
 The web radio panel appears by tapping the radio icon from the sidebar.
 
-Tab the "+" button to add a new radio station to the panel. You can search for radio stations or enter a url you know. This can be a plain mp3 stream url but also m3u/pls playlists.
+Tab the "+" button to add a new radio station to the panel. You can search for radio stations or
+enter a url you know. This can be a plain mp3 stream url but also m3u/pls playlists.
 
 Stop playing a radio station by pressing its button again.
 
 #### How to remove or edit a radio station button
 
-Just tap on a radio station button a bit longer ("long press") to open the radio streams configuration window. There you can alter the radio stream for that button or remove it.
+Just tap on a radio station button a bit longer ("long press") to open the radio streams
+configuration window. There you can alter the radio stream for that button or remove it.
