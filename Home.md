@@ -2,6 +2,14 @@
 [[> Häufig gestellte Fragen (Deutsch) |faq_de]]
 ## Frequently Asked Questions (FAQ)
 
+### Where do I find support ?
+If your question is not listed here, please try to post it to the public mailing list at 
+https://groups.google.com/d/forum/night-clock. 
+
+### Ads
+#### How do I remove the ads ?
+Night Clock does not show any advertisements, neither in the free version nor in the paid versions. If you observe any ads check the other apps on your device. I don't want to contribute to a world which is full of ads in all possible situations of life.
+
 ### In-App payments
 #### Which payment options do I have ?
 There a different packages available.
