@@ -2,6 +2,33 @@
 
 [[Frequently Asked Questions - FAQ (English)|home]]
 
+## Wo finde ich Hilfe ?
+Wenn Ihre Frage hier nicht beantwortet wird, dann stellen Sie diese bitte auf der öffentlichen Mailingliste:
+https://groups.google.com/d/forum/night-clock. 
+
+## In-App Käufe
+### Welche Pakete kann ich kaufen ?
+#### Vollversion
+Schaltet alle bezahlten Funktionen auf einmal frei. Die Vollversion ist verfügbar, solange kein Einzelpaket erworben wurde.
+
+#### Wetter- und Designpaket
+Fügt Wetterinformationen hinzu (als Statuszeile und als Wettervorschau)
+
+Nur ein analoges und ein digitales Uhrendesign sind in der freien Version verfügbar. Das Wetter- und Designpaket schaltet weitere analoge Designs frei, die über einen eingebauten Editor kreativ verändert werden können. 
+
+#### Internetradio
+Diese Paket erlaubt das Abspielen von Radiostreams. Ebenso können eigene Töne oder Radiostreams zum Wecken verwendet werden.
+
+#### Fähigkeiten
+Fügt zusätzliche Fähigkeiten hinzu:
+ - Always On: Start der App ohne eine angeschlossene Stromquelle.
+ - Programmierter Autostart: Start der App zu einer voreingestellten Uhrzeit (ohne einen Alarm stellen zu müssen)
+ - Autostart bei neuen Benachrichtigungen
+
+#### Spende
+Um Ihre Anerkennung für diese App zu zeigen und zusätzlich zu unterstützen, können Sie eine Spende hinterlassen. 
+Damit werden die bezahlten Features ebenfalls freigeschaltet. Als besondere Aufmerksamkeit gibt es eine exklusive Überraschung: ein Retro-Flipkarten Design.  
+
 ## Autostart/ Always on
 
 Für den Autostart gibt es zwei Möglichkeiten: Autstart und Always On
