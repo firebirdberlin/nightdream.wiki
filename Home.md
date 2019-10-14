@@ -27,11 +27,11 @@ Only one digital clock layout and one analog clock layout can be accessed
 in the free version. The package adds new analog clock faces. Which can
 freely be modified using an integrated designer.
 
-#### Web radio package
+##### Web radio package
 Adds the ability to play web radio streams from the main interface.
 Custom sounds or radio streams can be used as alarm clock.
 
-#### Abilities
+##### Abilities
 Adds additional abilities to the app.
  - Always On: Start the app automatically without connecting a power
  source.
@@ -39,8 +39,8 @@ Adds additional abilities to the app.
  having to setup an alarm)
  - Notifications: start the app when new notifications show up.
 
-#### Donation
-I you like to send a special appreciation for the app you can choose a
+##### Donation
+If you like to send a special appreciation for the app you can choose a
 donation. I will grant access to the paid features. As a special gift
 the donation unlocks a retro flip card design.
 
