@@ -42,3 +42,8 @@ Der Zeitraum, in dem der Autostart aktiv ist, kann definiert werden. Sind zum St
 Always on ergänzt den Autostart im Fall, dass keine Stromquelle verbunden ist. Die App wird dann gestartet, wenn das Gerät in den Standby wechselt. Es kann ein Zeitraum definiert werden, in dem die Funktion aktiv ist. Unter einem einstellbaren Ladestand des Akkus ist die Funktion abgeschaltet, um den Akku nicht zu schnell zu entladen. Ist die Funktion "mit Bildschirm nach oben" aktiviert, dann muss das Gerät auf einen Tisch liegen, damit die "Always On" Funktion aktiviert wird.
 
 Ich empfehle ergänzend die Funktion Automatisch beenden > Nach Timeout (im Akkubetrieb) zu verwenden, denn ein aktiviertes Display entlädt den Akku schnell. 
+
+## Wecker
+
+### Warum funktioniert die Aktivierung des WLANs für den Radiowecker nicht ? 
+Neuere Versionen von Android verbieten es leider, WLAN automatisch zu aktivieren, wenn sich das Gerät im Flugmodus befindet. Wenn sie das Internetradio als Wecker verwenden möchten, dann bleibt nur die Option auf den Flugmodus zu verzichten. Statt dessen könnten Sie Bluetooth, WLAN und Datenverbindungen manuell deaktivieren. 
