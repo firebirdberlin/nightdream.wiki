@@ -88,6 +88,10 @@ Weather data may not be shown for several reasons.
   - Please check if your location services are activated (e.g. battery saving, high accuracy)
  * The network may not be connected. Check your network connection.
 
+### The clock widget is not updated
+
+The clock widget needs to be updated once per minute. Due to restrictions of the Android system
+this is a difficult task. In order to ensure that the update works a foreground service is needed. The same service is managing the autostart of the app. It is indicated by showing a permanent notification in the notification area. If this service is not properly running (or interrupted by the android system) the widget is no longer updated. If you want to (re-) enable this service you can disable and re-enable the autostart of the app. This triggers the start of the service. 
 
 ### Night mode
 Night Clock has two modes of operation: day mode and night mode.
